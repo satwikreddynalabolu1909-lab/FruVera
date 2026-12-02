@@ -1,0 +1,21 @@
+{
+  "projectId": "73382584",
+  "functions": {
+    "otp-send": {
+      "hasChanged": false,
+      "hash": "a12f577bf11b8947ad3da7eeb77401bacbb11b29dab987e8c61b12171ccd8a80"
+    },
+    "otp-verify": {
+      "hasChanged": false,
+      "hash": "9280872cc1999e9cc7a807e44e39fe829d0c5d74bce0c9f98705b369a3f1fb21"
+    },
+    "razorpay-order": {
+      "hasChanged": false,
+      "hash": "c0fb7a99e8d4df7de1346c3c38cbb4f94394d842e4f9ef683ccaf996aab3375b"
+    },
+    "razorpay-verify": {
+      "hasChanged": false,
+      "hash": "1887977761358bb12e24bfc5c793c3b4bba604297e64be19ca09126879e5a27b"
+    }
+  }
+}
